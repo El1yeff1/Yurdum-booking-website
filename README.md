@@ -13,8 +13,24 @@ This demo showcases how advanced animations and smooth state changes can elevate
 - **Interactive Demos:** Fully functional UI states for booking previews, image galleries, and listing cards.
 
 ## 🚀 Tech Stack
-- **Frontend:** [React / Tailwind CSS / Your Tech Stack Here]
-- **Animations:** [CSS Animations / Framer Motion / etc.]
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS 4, Radix UI
+- **Animations:** Framer Motion, GSAP
+- **Maps:** Leaflet
+- **Testing:** Playwright
 - **Design Inspiration:** Airbnb Design System + Custom Motion System
- 
 
+## 🛠️ Run Locally
+
+Requires Node.js 20.19+ and pnpm.
+
+```sh
+pnpm install
+pnpm dev
+```
+
+| Command | Description |
+| --- | --- |
+| `pnpm build` | Production build |
+| `pnpm preview` | Preview the production build |
+| `pnpm typecheck` | TypeScript type check |
+| `pnpm test` | Playwright tests |
