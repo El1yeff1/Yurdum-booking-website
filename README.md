@@ -34,3 +34,4 @@ pnpm dev
 | `pnpm preview` | Preview the production build |
 | `pnpm typecheck` | TypeScript type check |
 | `pnpm test` | Playwright tests |
+
